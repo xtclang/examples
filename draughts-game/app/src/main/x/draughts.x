@@ -88,8 +88,8 @@ module draughts.examples.org {
          * The schema a host injects, under the name "schema".
          *
          * Containers disagree on how to report a resource they do not have: the top-level one
-         * `xec` creates yields Null for a nullable injection, while a nested one -- the test
-         * runner, or a platform hosting several apps -- throws. Both mean "not hosted".
+         * `xtc run` creates yields Null for a nullable injection, while a nested one -- the
+         * test runner, or a platform hosting several apps -- throws. Both mean "not hosted".
          */
         private conditional DraughtsSchema hostedSchema() {
             try {

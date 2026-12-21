@@ -642,7 +642,7 @@ Paths contain `-` only (`c3-e5-g7`), so they are URL-safe as written. Room codes
 
 Each web service holds its own connection (`@Lazy schema.calc() = Database.connect()`), so two services never share a transaction.
 
-Step 2 is what lets `xec`, the tests and a bare `xec draughts.xtc` work without a host. On a platform that injects the schema (the intended deployment), step 1 applies and the fallback is not used. This path has not been exercised on the real platform.
+Step 2 is what lets `xtc run`, the tests and a bare `xtc run draughts.xtc` work without a host. On a platform that injects the schema (the intended deployment), step 1 applies and the fallback is not used. This path has not been exercised on the real platform.
 
 ---
 
